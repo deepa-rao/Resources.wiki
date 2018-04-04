@@ -19,4 +19,4 @@
 * [Add an exciting project to GitHub using the command line](https://gist.github.com/alexpchin/102854243cd066f8b88e) 
 * * Sometimes need to 'git pull' before you can 'push' to origin master on GitHub
 * * git push origin master -f
-
+* * [fetch, merge, pull, push] (https://github.com/STAT545-UBC/Discussion/issues/387)
