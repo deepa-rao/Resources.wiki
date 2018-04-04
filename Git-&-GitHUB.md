@@ -1,9 +1,3 @@
-
-
-* [Add an exciting project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
-
-## Coding Cheat Sheet
-
 ## Git Commands
 
 | Command | Description |
@@ -20,3 +14,6 @@
 | git log <file>| Show commits for only this file, starting with the newest |
 | git log <folder>| Show commits for only this folder, starting with the newest |
 | git help [command]| Get help on the command line |
+
+## Helpful tools
+* [Add an exciting project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
