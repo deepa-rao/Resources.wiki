@@ -16,4 +16,5 @@
 | git help [command]| Get help on the command line |
 
 ## Helpful tools
-* [Add an exciting project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+* [Add an exciting project to GitHub using the command line](https://gist.github.com/alexpchin/102854243cd066f8b88e) (Sometimes need to 'git pull' before you can 'push' to origin master on GitHub)
+
