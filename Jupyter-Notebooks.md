@@ -1,0 +1,1 @@
+* [Spell Check] (http://www.simulkade.com/posts/2015-04-07-spell-checking-in-jupyter-notebooks.html)
