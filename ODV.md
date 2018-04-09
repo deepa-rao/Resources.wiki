@@ -1,10 +1,6 @@
 # Ocean Data View (ODV)
 
-Create maps of:
-* profiles
-* trajectories
-* sections
-* time-series data
+Create maps of profiles, trajectories, sections, time-series data, all with metadata (quality flags, time, etc.)
 
 ### ODV Directory
 
