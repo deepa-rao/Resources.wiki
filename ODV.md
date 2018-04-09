@@ -8,3 +8,4 @@ ODV automatically creates a directory __ODV__ in the user's document directory. 
 
 ### Resources
 * [ODV - Getting Started](file:///Applications/Ocean%20Data%20View%20(64bit).app/Contents/Resources/doc4/odvGettingStarted.htm)
+* [ODV - How To] (file:///Applications/Ocean%20Data%20View%20(64bit).app/Contents/Resources/doc4/odvHowTo.htm)
