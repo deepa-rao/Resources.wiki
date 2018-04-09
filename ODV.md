@@ -10,3 +10,4 @@ ODV automatically creates a directory __ODV__ in the user's document directory. 
 * [ODV - Users Guide](http://www.irb.hr/users/precali/Znanost.o.Moru/Obrada.Podataka/Vjezbe/Software/ODV/odv4Guide.pdf) Most detailed guide 
 * [ODV - Getting Started](file:///Applications/Ocean%20Data%20View%20(64bit).app/Contents/Resources/doc4/odvGettingStarted.htm)
 * [ODV - How To](file:///Applications/Ocean%20Data%20View%20(64bit).app/Contents/Resources/doc4/odvHowTo.htm)
+* [Use your own data with ODV - how to format spreadsheet](https://sites.google.com/site/utmsiodv/home/tutorial/6-using-your-own-data)
