@@ -1,0 +1,14 @@
+# Ocean Data View (ODV)
+
+Create maps of:
+* profiles
+* trajectories
+* sections
+* time-series data
+
+### ODV Directory
+
+ODV automatically creates a directory __ODV__ in the user's document directory. It contains map resources and other materials for customizing code (palettes, etc.). When creating ODV maps, create subdirectories within this folder. 
+
+### Resources
+* [ODV - Getting Started](file:///Applications/Ocean%20Data%20View%20(64bit).app/Contents/Resources/doc4/odvGettingStarted.htm)
