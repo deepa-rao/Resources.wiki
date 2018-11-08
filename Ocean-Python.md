@@ -1,4 +1,8 @@
-## Read CTD Data
+# ODE Integration
+
+* [Python ODE Solver](https://apmonitor.com/pdc/index.php/Main/SolveDifferentialEquations)
+
+# Read CTD Data
 
 First, you need `<pip install ctd>` and `<from ctd import DataFrame>`
 
